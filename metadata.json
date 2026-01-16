@@ -1,0 +1,9 @@
+{
+  "name": "Tabor - Smart Queue Management",
+  "description": "An intelligent queue and appointment management system designed to eliminate physical waiting times through real-time tracking, VIP prioritization, and AI-driven traffic predictions.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
